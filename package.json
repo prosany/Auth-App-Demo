@@ -1,0 +1,21 @@
+{
+  "name": "authentication",
+  "private": true,
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.8",
+    "@types/node": "^20.19.16",
+    "turbo": "latest",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "clean": "turbo run clean",
+    "lint": "turbo run lint",
+    "format": "biome check",
+    "format:fix": "biome check --write",
+    "bootstrap": "pnpm install && pnpm turbo build"
+  },
+  "packageManager": "pnpm@10.5.2",
+  "dependencies": {}
+}
